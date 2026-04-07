@@ -1,0 +1,89 @@
+# Banker's Algorithm Simulation (Safe State Detection)
+
+## Deskripsi
+
+Program ini merupakan implementasi Banker's Algorithm menggunakan Python untuk menentukan apakah suatu sistem berada dalam kondisi **safe state** atau tidak.
+
+Algoritma ini digunakan dalam sistem operasi untuk **menghindari deadlock** dengan memastikan setiap proses dapat dieksekusi sampai selesai tanpa konflik resource.
+
+/
+
+## Tujuan
+
+* Menghitung Need Matrix
+* Mengecek kondisi safe state
+* Menampilkan safe sequence (urutan aman proses)
+
+/
+
+## Cara Kerja Program
+
+1. Program membaca:
+
+   * Allocation (resource yang digunakan)
+   * Maximum (kebutuhan maksimum)
+   * Available (resource tersedia)
+
+2. Menghitung:
+   Need = Maximum - Allocation
+
+3. Proses dijalankan jika:
+   Need ≤ Available
+
+4. Jika proses selesai:
+
+   * Resource dikembalikan
+   * Ditambahkan ke urutan aman
+
+5. Jika semua proses selesai → sistem SAFE STATE
+
+/
+
+## Cara Menjalankan
+
+Jalankan perintah berikut di terminal:
+
+python bankers.py
+
+/
+
+## Contoh Output
+
+=== PROSES CEK SAFE STATE ===
+
+Proses P0 dijalankan
+Resource sebelum: [2, 1, 1]
+Resource sesudah: [3, 1, 2]
+
+SISTEM SAFE
+Urutan: P0 -> P2 -> P1 -> P3
+
+/
+
+## Struktur Project
+
+bankers-algorithm/
+├── bankers.py
+├── README.md
+
+/
+
+## Konsep
+
+* Deadlock Avoidance
+* Resource Allocation
+* Safe State Detection
+
+/
+
+## Kesimpulan
+
+Banker's Algorithm memastikan sistem tetap aman dengan hanya menjalankan proses yang tidak menyebabkan deadlock.
+
+/
+
+## Author
+
+Nama: Raka Muhammad Fachrurrazi
+NRP: 152024194
+
